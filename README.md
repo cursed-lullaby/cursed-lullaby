@@ -3,7 +3,7 @@
 <summary>⠀ ⠀Ი𐑼ㅤㅤ⎯⎯⎯ </summary>
   <br>
 <p align="center">
-sai⠀/ shampo⠀⊹⠀any prns⠀9teen
+sai⠀/⠀shampo⠀⊹⠀any prns⠀9teen
   <br>
 c+h welc⠀w2i preferred 𑄹 
   <br>
