@@ -1,4 +1,7 @@
 <div align="center">
+<img height="260" alt="apng_motion 1" src="https://github.com/user-attachments/assets/5be57587-b2e0-4e2b-af3d-e96cf7994ccf" />
+</div>
+<div align="center">
 <details> 
 <summary>⠀ ⠀Ი𐑼ㅤㅤ⎯⎯⎯ </summary>
   <br>
