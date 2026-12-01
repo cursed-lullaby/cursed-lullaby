@@ -8,12 +8,15 @@ sai⠀/⠀shampo⠀⊹⠀any prns⠀9teen
 c+h welc⠀w2i preferred 𑄹 
   <br>
   <br>
-  socially awkward⠀𓏸⠀-16 dni pls
+  socially awkward⠀✿⠀<code>-16 dni pls</code>
   <br>
   always offtab,⠀i disconnect randomly
   <br>
   <br>
-  current interests⠀svsss, tgcf, blood x, black butler
+  <img height="30" alt="Untitled150_20261201125333" src="https://github.com/user-attachments/assets/018b8d19-8be2-4a1d-812c-f1d9d76e1b5b" />
+  <br>
+  <br>
+  <code>current interests</code>⠀svsss, tgcf, blood x, black butler
   <br>
   + more⠀int freely anytime⠀♡
 </p>
